@@ -1,0 +1,7 @@
+Date: 2025-06-06 20:04:32
+Cashier: james
+Items:
+- PM1 Chicken Paa x2 = ₱244
+- PM2 Chicken Pecho x2 = ₱284
+Total: ₱528
+----------------------------------------
